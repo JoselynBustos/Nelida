@@ -1,0 +1,11 @@
+target/
+.idea/
+*.iws
+*.iml
+*.ipr
+.vscode/
+.DS_Store
+application-local.properties
+bd.properties
+src/main/resources/credentials.properties
+src/main/resources/wallet/
